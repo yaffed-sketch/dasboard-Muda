@@ -1,0 +1,6 @@
+{
+  "name": "WASIATAHU - Dasbor Verifikasi Fungsional Muda",
+  "description": "Dasbor Fungsional Muda untuk meninjau hasil verifikasi awal, mengelola jadwal pembukaan wasiat dan otorisasi, memantau batas SLA, serta mengakses riwayat verifikasi dan arsip dokumen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
